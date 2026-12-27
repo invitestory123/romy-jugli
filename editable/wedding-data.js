@@ -12,7 +12,7 @@ window.WEDDING_DATA = {
   },
 
   // Drives countdown timer, calendar export, and date displays
-  weddingDate: "2027-02-04T16:00:00+05:30",
+  weddingDate: "2027-02-04T15:00:00+05:30",
   displayDate: "Thursday, February 4th, 2027",
   tagline: `Together since childhood.\nForever begins now.`,
 
@@ -23,6 +23,8 @@ window.WEDDING_DATA = {
   },
 
   hero: {
+    // Full combined childhood photo of both Romy & Jugil (shown uncropped in Hero)
+    childhoodCouple: "./editable/assets/childhood-couple.jpg",
     childhoodBride: "./editable/assets/childhood-bride.png",
     childhoodGroom: "./editable/assets/childhood-groom.png",
     portraitBride: "./editable/assets/portrait-bride.jpg",
@@ -33,24 +35,24 @@ window.WEDDING_DATA = {
 
   story: [
     {
-      title: "Two Little Hearts",
-      date: "The Early Days",
-      text: "Long before our paths crossed, two bright smiles and curious hearts were growing up — unaware of the beautiful forever waiting ahead.",
+      date: "The Unexpected Beginning",
+      title: "A Funny Little Coincidence",
+      text: "It all started with our parents playing matchmakers. Neither of us had any big expectations, and as it turns out, we were both in Kerala for a little holiday around the same time, without even knowing the other was there! Looking back, the timing couldn’t have been more amusing. Life was clearly planning something behind our backs.",
     },
     {
-      title: "The Journey",
-      date: "Growing Together",
-      text: "Through shared laughter, quiet walks, late-night conversations, and endless memories, what began as a spark gently grew into home.",
+      date: "The First Meeting",
+      title: "Not Quite Your Typical First Date",
+      text: "Our first date was a family affair — quite literally, because our parents came along! Romy, who would usually have plenty to say, wasn’t exactly thrilled to be there. Jugil, on the other hand, seemed perfectly comfortable and had no trouble keeping things going. But somewhere between the awkward beginnings and the conversations that followed, we both felt a little something. So, we decided to give it a chance.",
     },
     {
-      title: "The Promise",
-      date: "She Said Yes",
-      text: "Hand in hand with hearts full of gratitude and a ring to seal the promise, Jugil asked — and Romy said yes to a lifetime together.",
+      date: "Getting to Know Each Other",
+      title: "A Little Bit Alike, A Little Bit Different",
+      text: "What followed was a lot of conversations, laughter and slowly discovering each other. We realised we had so much in common, yet were different in all the ways that made things interesting. We didn’t rush anything. We took our time, figured each other out and built something that became far more meaningful than either of us had expected.",
     },
     {
-      title: "The Wedding",
       date: "February 2027",
-      text: "Now we begin our greatest chapter together at St Jude Church, Kurumbalakotta. We would be honoured to have you celebrate with us.",
+      title: "And Here We Are!",
+      text: "Funny how a meeting neither of us had planned turned into a life neither of us wants to imagine without the other. From an introduction arranged by our parents to choosing each other for all the days ahead, we’re so glad we gave this little coincidence a chance. Now, it’s time for our favourite people to celebrate with us as we begin our next adventure!",
     },
   ],
 
@@ -58,7 +60,7 @@ window.WEDDING_DATA = {
     ceremony: {
       title: "Church Wedding",
       venue: "St Jude Church, Kurumbalakotta",
-      time: "4:00 PM",
+      time: "3:00 PM",
       note: "Kottathara P.O., Wayanad, Kerala 673124",
     },
     reception: {
@@ -138,7 +140,7 @@ window.WEDDING_DATA = {
   calendar: {
     title: "Romy & Jugil — Wedding",
     description:
-      "Church wedding at St Jude Church, Kurumbalakotta at 4:00 PM, followed by reception at St Joseph’s Church, Chundakkara.",
+      "Church wedding at St Jude Church, Kurumbalakotta at 3:00 PM, followed by reception at St Joseph’s Church, Chundakkara.",
     durationHours: 3,
   },
 
